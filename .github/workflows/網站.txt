@@ -1,4 +1,0 @@
-<h2>訊息看板</h2>
-<p id="demo"></p>
-
-<script src="script.js"></script>
